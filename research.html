@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Oncolytic-Adenovirus Research by Lakshitha Vengadeswaran."
+    />
+    <title>Oncolytic-Adenovirus Research — Lakshitha Vengadeswaran</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Lakshitha Vengadeswaran home">
+        <span class="brand-mark">LV</span>
+        <span class="brand-name">Lakshitha Vengadeswaran</span>
+      </a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="seniorgo.html">seniorGo</a>
+        <a href="research.html" aria-current="page">Research</a>
+      </nav>
+
+      <a class="contact-link" href="mailto:vkalpsm@gmail.com">
+        <span>Get in touch</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="project-page research-page" aria-labelledby="project-title">
+        <h1 id="project-title">Oncolytic-Adenovirus Research</h1>
+        <p>
+          I modeled tumor growth and viral spread for two oncolytic adenoviruses,
+          wild-type Wt-Ad5 and engineered ICVB-1042, using a system of ordinary
+          differential equations that tracked uninfected tumor cells, infected
+          cells that produce virus and die, free virus that is cleared, and
+          interferon-induced resistant cells whose resistance wanes over time.
+          I wrote Python code to fit the model by minimizing the sum of squared
+          residuals, first estimating the tumor growth rate from vehicle-control
+          data and then fitting viral titer and tumor volume simultaneously for
+          each virus across injections given at three time points (days 0, 3,
+          and 6). After the first version of the model overpredicted tumor
+          clearance, I revised it by adding an interferon-induced resistant
+          cell population. I then quantified parameter uncertainty with 1,000
+          bootstrap fits and compared each virus's distributions using
+          Mann-Whitney U tests, which showed significant differences in viral
+          production rate (p = 0.0003) and clearance rate (p = 0.0004), with
+          ICVB-1042 showing the higher production rate, consistent with greater
+          effectiveness when delivered systemically. I am first author of the
+          research poster "Characterization of oncolytic adenovirus ICVB-1042,"
+          which I presented at the 2026 TCU Spring Student Research Symposium
+          and the 2026 SIAM TX-LA Conference, and I am co-authoring a manuscript
+          on the model and its results with Dr. Dobrovolny.
+        </p>
+        <figure class="research-board">
+          <img
+            class="research-board-image"
+            src="characterization-oncolytic-adenovirus-1042.jpg"
+            alt="Research poster titled Characterization of oncolytic adenovirus ICVB-1042"
+          />
+          <figcaption>
+            Characterization of oncolytic adenovirus ICVB-1042
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>
